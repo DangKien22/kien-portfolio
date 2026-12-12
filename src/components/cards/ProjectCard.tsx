@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import type { Project } from '../types/project'
+import type { Project } from '../../types/project'
 
 interface ProjectCardProps {
   project: Project

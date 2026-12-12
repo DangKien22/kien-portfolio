@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ArrowUpRight, Search } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import ProjectCard from '../components/ProjectCard'
+import ProjectCard from '../components/cards/ProjectCard'
 import { projects } from '../data/projects'
 import type { ProjectCategory } from '../types/project'
 

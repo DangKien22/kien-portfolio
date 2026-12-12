@@ -1,5 +1,5 @@
 import { Route, Routes } from 'react-router-dom'
-import SiteLayout from './components/SiteLayout'
+import SiteLayout from './components/layout/SiteLayout'
 import HomePage from './pages/HomePage'
 import ProjectsPage from './pages/ProjectsPage'
 import NotFoundPage from './pages/NotFoundPage'

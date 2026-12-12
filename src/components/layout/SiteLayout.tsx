@@ -2,10 +2,10 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { profile } from '../data/profile'
-import { useScrollReveal } from '../hooks/useScrollReveal'
-import CursorRing from './CursorRing'
-import IntroOverlay from './IntroOverlay'
+import { profile } from '../../data/profile'
+import { useScrollReveal } from '../../hooks/useScrollReveal'
+import CursorRing from '../navigation/CursorRing'
+import IntroOverlay from '../intro/IntroOverlay'
 
 export default function SiteLayout() {
   const { t, i18n } = useTranslation()

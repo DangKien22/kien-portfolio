@@ -8,7 +8,7 @@ import {
   GraduationCap,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import ProjectCard from '../components/ProjectCard'
+import ProjectCard from '../components/cards/ProjectCard'
 import { capabilities, experience, profile } from '../data/profile'
 import { projects } from '../data/projects'
 

@@ -10,7 +10,7 @@ Portfolio mẫu của Trung Kiên, Frontend Developer, xây dựng bằng React,
 - Điều hướng responsive và trang 404.
 - Dữ liệu hồ sơ và dự án được tách riêng trong `src/data/`.
 - Email hiển thị là địa chỉ placeholder `trung-kien@example.com`; các dự án là concept hư cấu, không có liên kết demo.
-- Hero hiện dùng monogram trang trí; scene 3D tương tác thuộc giai đoạn triển khai tiếp theo.
+- Hero dùng monogram trang trí; intro có fallback 2D và scene Three.js tương tác khi WebGL khả dụng.
 - CV cá nhân không được đưa vào repository hoặc build production; ảnh bên thứ ba không được đưa vào repository.
 
 ## Yêu cầu
@@ -43,6 +43,11 @@ File deploy được tạo trong `dist/`.
 - Thêm CV đã được rà soát thông tin cá nhân riêng nếu muốn xuất bản; CV hiện tại không được đưa vào repository.
 - Thông tin tiêu đề trang: `index.html`.
 - Font Google được tải từ Google Fonts; nếu cần chạy hoàn toàn offline, bỏ dòng `@import` đầu `src/styles.css` và dùng font hệ thống.
+
+## Tài liệu
+
+- [Hướng dẫn project và workflow UI](./docs/README.md).
+- Các prompt triển khai theo từng giai đoạn nằm trong [`docs/website-clone/`](./docs/website-clone/).
 
 ## Xử lý lỗi thường gặp
 

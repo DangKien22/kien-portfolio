@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type RefObject } from 'react'
 import type * as THREE from 'three'
 
 export interface PacketScenePoint {
@@ -6,7 +6,7 @@ export interface PacketScenePoint {
   y: number
 }
 
-interface ThreePacketSceneProps {
+interface ThreePacketSceneOptions {
   enabled: boolean
   aim: PacketScenePoint
   packets: PacketScenePoint[]
@@ -20,8 +20,10 @@ interface SceneState {
   caught: number[]
 }
 
-export default function ThreePacketScene({ enabled, aim, packets, caught, onModeChange }: ThreePacketSceneProps) {
-  const hostRef = useRef<HTMLDivElement>(null)
+export function useThreePacketScene(
+  hostRef: RefObject<HTMLDivElement | null>,
+  { enabled, aim, packets, caught, onModeChange }: ThreePacketSceneOptions,
+) {
   const stateRef = useRef<SceneState>({ aim, packets, caught })
   const modeCallbackRef = useRef(onModeChange)
 
@@ -239,22 +241,5 @@ export default function ThreePacketScene({ enabled, aim, packets, caught, onMode
       disposeSceneResources()
       host.classList.remove('is-fallback')
     }
-  }, [enabled])
-
-  return (
-    <div ref={hostRef} className="packet-scene" aria-hidden="true">
-      <div className="packet-scene-fallback">
-        <span className="packet-fallback-orbit" />
-        <span className="packet-fallback-orbit packet-fallback-orbit-inner" />
-        {packets.map((point, index) => (
-          <span
-            className={`packet-fallback-cube${caught.includes(index) ? ' is-caught' : ''}`}
-            style={{ left: `${point.x * 100}%`, top: `${point.y * 100}%` }}
-            key={index}
-          />
-        ))}
-        <span className="packet-fallback-catcher" style={{ left: `${aim.x * 100}%`, top: `${aim.y * 100}%` }} />
-      </div>
-    </div>
-  )
+  }, [enabled, hostRef])
 }

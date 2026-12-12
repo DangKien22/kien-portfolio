@@ -12,14 +12,14 @@ This folder is a sequence of executable prompts, not a request to begin implemen
 
 | File | Stage | Purpose |
 |---|---:|---|
-| `01-reference-analysis.md` | 1 | Inspect the live reference and produce an evidence-based specification. No implementation. |
-| `02-project-analysis.md` | 2 | Inspect the existing application and produce a safe, project-specific implementation plan. |
-| `03-ui-implementation.md` | 3 | Recreate the portfolio’s sections and content using the existing React application. |
-| `04-visual-refinement.md` | 4 | Compare the implementation with the reference and refine visual fidelity. |
-| `05-animation-interactions.md` | 5 | Implement and tune motion, navigation, cursor, scroll, and project interactions. |
-| `06-intro-threejs.md` | 6 | Build or refine the introductory packet-catching experience and Three.js scene. |
-| `07-responsive-optimization.md` | 7 | Validate and optimize desktop through mobile, including touch and 3D behavior. |
-| `08-testing-finalization.md` | 8 | Run final visual, functional, accessibility, responsive, console, build, and performance checks; fix issues. |
+| [`01-reference-analysis.md`](./website-clone/01-reference-analysis.md) | 1 | Inspect the live reference and produce an evidence-based specification. No implementation. |
+| [`02-project-analysis.md`](./website-clone/02-project-analysis.md) | 2 | Inspect the existing application and produce a safe, project-specific implementation plan. |
+| [`03-ui-implementation.md`](./website-clone/03-ui-implementation.md) | 3 | Recreate the portfolio’s sections and content using the existing React application. |
+| [`04-visual-refinement.md`](./website-clone/04-visual-refinement.md) | 4 | Compare the implementation with the reference and refine visual fidelity. |
+| [`05-animation-interactions.md`](./website-clone/05-animation-interactions.md) | 5 | Implement and tune motion, navigation, cursor, scroll, and project interactions. |
+| [`06-intro-threejs.md`](./website-clone/06-intro-threejs.md) | 6 | Build or refine the introductory packet-catching experience and Three.js scene. |
+| [`07-responsive-optimization.md`](./website-clone/07-responsive-optimization.md) | 7 | Validate and optimize desktop through mobile, including touch and 3D behavior. |
+| [`08-testing-finalization.md`](./website-clone/08-testing-finalization.md) | 8 | Run final visual, functional, accessibility, responsive, console, build, and performance checks; fix issues. |
 
 ### Execution order and stage gates
 
